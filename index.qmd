@@ -32,11 +32,11 @@ Hello! I’m Jungsik Choi, a Ph.D. candidate in Sociology and Social Data Analyt
 </p>
 
 <p>
-My research examines how political institutions, historical change, and sociodemographic characteristics shape public opinion and media discourse about science, nation-states, and democracy.
+My research examines how political institutions, historical change, and sociodemographic characteristics shape public opinion and media discourse about modern institutions.
 </p>
 
 <p>
-My current work examines (1) how institutional contexts shape the divergent grounds on which scientific authority is legitimized across countries, (2) how U.S. news media construct symbolic hierarchies among foreign countries, and (3) how the organization of beliefs about democracy varies across countries.
+My current work examines (1) how institutional contexts shape the divergent grounds on which scientific authority is legitimized across countries, (2) how U.S. news media construct symbolic hierarchies among foreign countries, and (3) how U.S. citizens organize their evaluations of foreign countries.
 </p>
 
 <p>
@@ -44,7 +44,7 @@ In related work on collective intelligence, I study how social networks and the 
 </p>
 
 <p>
-Across these projects, I draw on cross-national surveys, historical news archives, and social media data. My methods include regression modeling, computational text analysis, and network analysis.
+Across these projects, I draw on cross-national and U.S. surveys, historical news archives, and social media data. My methods include regression modeling, computational text analysis, and network analysis.
 </p>
 
 </div>
